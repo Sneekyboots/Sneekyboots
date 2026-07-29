@@ -39,20 +39,6 @@ $ ./WHO_AM_I.exe
 
 ---
 
-<div align="center">
-
-## 📊 GitHub Stats
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Sneekyboots&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d0d0d&title_color=FF6F61&icon_color=FF6F61&text_color=f0f0f0" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sneekyboots&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d0d0d&title_color=FF6F61&text_color=f0f0f0" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Sneekyboots&theme=tokyonight&hide_border=true&background=0d0d0d&ring=FF6F61&fire=FF6F61&currStreakLabel=FF6F61" alt="GitHub Streak" />
-
-</div>
-
----
 
 ## ⚙️ Stack
 
