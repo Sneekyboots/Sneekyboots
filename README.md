@@ -15,25 +15,13 @@
 $ ./WHO_AM_I.exe
 
 > booting up...
-████████████████████████████░░  92%  loading repos...
-█████████████████████████████░  97%  compiling personality...
-██████████████████████████████ 100%  done.
 
 ┌─────────────────────────────────────────────────────────────┐
 │  name    →  Ruth (@sneekyboots)                             │
 │  age     →  23                                              │
-│  loc     →  Bengaluru, India                                │
-│  role    →  ZK engineer · agentic systems · on-chain arch   │
-│                                                             │
-│  I don't specialize in one chain.                           │
-│  I specialize in hard problems.                             │
-│                                                             │
-│  261 R1CS constraints live on BSC testnet.                  │
-│  A $50B banking primitive rebuilt in Rust.                  │
-│  A behavioral agent that flags when I'm lying to myself.    │
-│                                                             │
-│  92+ repos. 4 chains in production.                         │
-│  Working alone. Shipping anyway.                            │
+│  loc     →  Bengaluru                                       |
+│  role    →  ZK engineer · Agentic Systems Engineer ·        │
+│                                                             |
 └─────────────────────────────────────────────────────────────┘
 ```
 
@@ -49,53 +37,6 @@ Chains     →  Solana · EVM · BNB · Polkadot · Cardano · Sui · Token-2022
 Agentic    →  LangChain · LangGraph · CrewAI · MCP servers · RAG pipelines
 LLM infra  →  Ollama · fine-tuning · Graphiti · Mem0 · ElizaOS v2
 Other      →  Fireblocks MPC · HL7 FHIR · ElevenLabs · Android sensing APIs
-```
-
----
-
-## 🏆 What I've shipped
-
-| | Project | What it does |
-|---|---|---|
-| ⚡ | **[NEXUS](https://ruth-builds.space)** | On-chain corporate cash pooling on Solana. Rebuilt a $50B+ banking primitive. Six-layer Anchor · Token-2022 · Fireblocks MPC · SIX BFI FX oracle. *StableHacks 2026 · Solana Foundation + AMINA Bank* |
-| 🔐 | **Verisafe + Veris** | Non-custodial BNPL with ZK credit scoring. 261 R1CS constraints. Groth16. Poseidon hash. Live on BSC testnet. *Production ZK on-chain* |
-| 🧠 | **TARS** | Behavioral intelligence agent. Maps how I think. Flags decisions that break my own patterns. Runs parallel decision simulations. *In progress · Canopy Accelerator applicant* |
-| 🔬 | **CoreDEX** | Coretime derivatives on Polkadot. Agile Coretime NFTs as financeable assets — forwards, options, yield vaults. Cross-VM Solidity/Rust. *Polkadot hackathon submission* |
-| 🌐 | **TARS Clinical** | Passive phone sensing for mood disorder monitoring. Psychotherapist-in-the-loop. Epic/Cerner HL7 FHIR. *Research design* |
-| 🤖 | **RUTH Agent** | Autonomous agent · SCOUT + FORGE modules · peer-dynamic personality · dry humor · direct challenge. *Internal tooling* |
-
----
-
-## 📍 Right Now
-
-```
-reading    →  Thaler's "Proofs, Arguments, and Zero Knowledge" + implementing every chapter
-building   →  zk-from-scratch (sumcheck → GKR → toy STARK in Rust)
-target     →  Plonky3 contributor by August 2026
-running    →  local AI stack on RTX 5070 Ti · WSL2 · Ollama · Hermes agent
-obsessing  →  FRI protocol · R1CS → AIR translation · Nova folding schemes
-```
-
-### 90-Day ZK Progress
-
-```
-Day  1–30  ████████░░░░░░░░░░░░░░░░░░░░░░  Foundations (Thaler Ch1–4 + sumcheck impl)
-Day 31–60  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  Toy STARK + Plonky3 circuits
-Day 61–90  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  OSS contributions + job hunt
-```
-
----
-
-## 💡 The Vibe
-
-```
-current obsession  →  ZK from scratch. no shortcuts. every line understood.
-stack this month   →  Plonky3 · Halo2 · FRI · polynomial commitments
-hidden talent      →  can explain Groth16 and still be funny about it
-ego check          →  building an AI to tell me when i'm wrong
-motto              →  "if it's cursed but the proof verifies → it ships"
-species            →  panda? owl? R1CS constraint? compilation unit? TBD.
-battlefield        →  backend supremacy. fight me, frontend folks.
 ```
 
 ---
