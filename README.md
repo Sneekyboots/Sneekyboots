@@ -18,7 +18,6 @@ $ ./WHO_AM_I.exe
 
 ┌─────────────────────────────────────────────────────────────┐
 │  name    →  Ruth (@sneekyboots)                             │
-│  age     →  23                                              │
 │  loc     →  Bengaluru                                       |
 │  role    →  ZK engineer · Agentic Systems Engineer ·        │
 │                                                             |
@@ -31,11 +30,10 @@ $ ./WHO_AM_I.exe
 ## ⚙️ Stack
 
 ```
-Systems    →  Rust · Anchor · native Solana programs · the good pain
+Systems    →  Rust · Anchor · native Solana programs ·
 ZK         →  Groth16 · Circom · Poseidon · R1CS · FRI (learning) · STARKs (building)
 Chains     →  Solana · EVM · BNB · Polkadot · Cardano · Sui · Token-2022
 Agentic    →  LangChain · LangGraph · CrewAI · MCP servers · RAG pipelines
-LLM infra  →  Ollama · fine-tuning · Graphiti · Mem0 · ElizaOS v2
 Other      →  Fireblocks MPC · HL7 FHIR · ElevenLabs · Android sensing APIs
 ```
 
