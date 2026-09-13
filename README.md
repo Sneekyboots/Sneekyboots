@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=52&weight=700&pause=1800&color=%23FF6F61&background=00000000&width=620&height=120&lines=RUTH;@sneekyboots;ZK+%2B+AI+%2B+Rust;ships+alone+anyway&center=true&letterSpacing=6" alt="RUTH" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=52&weight=700&pause=1800&color=%23FF6F61&background=00000000&width=620&height=120&lines=RUTH;Sriranjini+KS;@sneekyboots;ZK+%2B+AI+%2B+Rust;ships+alone+anyway&center=true&letterSpacing=6" alt="RUTH" />
 
 [![Website](https://img.shields.io/badge/ruth--builds.space-FF6F61?style=for-the-badge&logo=safari&logoColor=white)](https://ruth-builds.space)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sneekyboots122@gmail.com)
@@ -17,7 +17,7 @@ $ ./WHO_AM_I.exe
 > booting up...
 
 ┌─────────────────────────────────────────────────────────────┐
-│  name    →  Ruth (@sneekyboots)                             │
+│  name    →  Ruth (@Sriranjini KS)                           │
 │  loc     →  Bengaluru                                       |
 │  role    →  ZK engineer · Agentic Systems Engineer ·        │
 │                                                             |
