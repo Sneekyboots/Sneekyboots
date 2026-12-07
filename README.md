@@ -3,9 +3,7 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=52&weight=700&pause=1800&color=%23FF6F61&background=00000000&width=620&height=120&lines=RUTH;Sriranjini+KS;@sneekyboots;ZK+%2B+DeFi+%2B+protocols;proofs+on+chain&center=true&letterSpacing=6" alt="RUTH" />
 
 [![Website](https://img.shields.io/badge/portfolio-ranjinibuilds.xyz-FF6F61?style=for-the-badge&logo=safari&logoColor=white)](https://www.ranjinibuilds.xyz)
-[![GitHub Pages](https://img.shields.io/badge/mirror-github.io%2FRuth-24292f?style=for-the-badge&logo=github&logoColor=white)](https://sneekyboots.github.io/Ruth/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sriranjiniks583104@gmail.com)
-[![GitHub](https://img.shields.io/badge/113%2B_repos-Sneekyboots-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneekyboots)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sriranjini-ks/)
 [![X](https://img.shields.io/badge/@sneeky__boots-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sneeky_boots)
 
