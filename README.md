@@ -1,3 +1,5 @@
+<!-- Profile README: copy everything below into github.com/Sneekyboots/Sneekyboots as README.md (NOT this Ruth repo root). -->
+
 <div align="center">
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=52&weight=700&pause=1800&color=%23FF6F61&background=00000000&width=620&height=120&lines=RUTH;Sriranjini+KS;@sneekyboots;ZK+%2B+DeFi+%2B+protocols;proofs+on+chain&center=true&letterSpacing=6" alt="RUTH" />
@@ -149,18 +151,9 @@ Tooling    →  Fireblocks MPC · Foundry · Anchor tests · Surfpool
 
 ---
 
-## 🌐 This repository (`Ruth`)
+## 🌐 Portfolio site source
 
-The **sketchbook portfolio** you see at [ranjinibuilds.xyz](https://www.ranjinibuilds.xyz)  Next.js static export, work timelines, ZK/DeFi project cards, GitHub Pages backup.
-
-```bash
-npm ci && npm run dev              # local
-npm run build                      # www.ranjinibuilds.xyz
-npm run build:gh-pages             # sneekyboots.github.io/Ruth/
-```
-
-[DEPLOY.md](./DEPLOY.md) · Gallery images stay **local** (gitignored): [public/images/gallery/README.md](./public/images/gallery/README.md)
-
+The sketchbook UI is **[Ruth](https://github.com/Sneekyboots/Ruth)**  Next.js static export, timelines, project cards. Live at **[ranjinibuilds.xyz](https://www.ranjinibuilds.xyz)** · 
 ---
 
 ## 🐍 Contribution Activity
